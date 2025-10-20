@@ -1,0 +1,19 @@
+
+type User {
+  id: ID
+  username: String!
+  mailId: String!
+  contratno:String!
+  orders: [Orders]
+}
+
+type Orders {
+  id: ID
+  ordertype: String!
+  orderstatus:String!
+}
+
+type Query {
+   getusers: [User]
+  getUsers(id:ID!):User
+}

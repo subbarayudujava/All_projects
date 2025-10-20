@@ -1,0 +1,32 @@
+type Student {
+    studentId: ID
+    name: String!
+    phoneNo: String!
+    branch: String!
+    parent: Parent
+    maths_A: Int
+    maths_B: Int
+    science: Int
+    chemistry: Int
+    english: Int
+    physics: Int
+    totalMarks: Int
+    percentage: Float
+    resultClass: String
+}
+
+type Parent {
+    parentId: ID
+    motherName: String!
+    fatherName: String!
+    fatherMobile: String!
+    address: String!
+    mailId: String
+}
+
+type Query {
+    getStudents: [Student]
+    getStudentById(id: ID!): Student
+}
+
+

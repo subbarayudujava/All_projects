@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "Smanagement.endpoints.web.exposure.include",
+  "type": "java.lang.String",
+  "description": "A description for 'Smanagement.endpoints.web.exposure.include'"
+}]}
